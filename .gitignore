@@ -1,0 +1,18 @@
+node_modules
+.DS_Store
+*.tsbuildinfo
+dist/
+.env
+
+# next.js
+.next/
+out/
+next-env.d.ts
+
+/packages/*/package
+/packages/*/*.tgz
+.vscode
+# Local Netlify folder
+.netlify
+
+/demo/.vscode
